@@ -31,3 +31,5 @@ def test_place_falscher_spieler():
     b = Board(5, 5, 4)
     falsche_spielernummer = b.place(2, 1, 7)
     assert not falsche_spielernummer
+    assert b.array[2, 1] == 0
+    
