@@ -4,6 +4,7 @@ Aktuell nur ein Platzhalter aber gut für Klasse Game später.
 
 """
 
+
 def main():
     print("Das MNK-Spiel wird gestartet...")
 
