@@ -1,0 +1,25 @@
+[project]
+name = "mnk"
+version = "0.1.0"
+description = "mnk-konsolenspiel als unser Teamprojekt"
+readme = "README.md"
+authors = [
+    { name = "Noel", email = "noel291203@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.5.5",
+]
+
+[project.scripts]
+mnk = "mnk:main"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.7",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
