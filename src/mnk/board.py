@@ -12,9 +12,8 @@ class Board:
         col_ok = 0 <= col <= self.n - 1 # Hier gilt dasselbe wie bei den Zeilen
         if not row_ok or not col_ok: # Dann liegt das Feld nicht innerhalb des Boardes
             return False
-        player_number_ok = 1 <= player_number <= 2 # Es gib nur zwei Spieler, einmal Spieler 1 und Spieler 2. Alle anderen Zahlen werden nicht angenommen
-        if not player_number_ok: # Dann ist es kein gültiger Spieler
-            return False
+        if not (player_number == 1 or player_number == 2):# Es gib nur zwei Spieler, einmal Spieler 1 und Spieler 2. Alle anderen Zahlen werden nicht angenommen
+            return False 
         if self.array[row, col] == 0: # Prüfen ob das Feld frei ist
             self.array[row, col] = player_number # Feld besetzen bzw zuweisen
             return True
