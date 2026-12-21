@@ -1,2 +1,4 @@
 from .board import Board
-from .players import Player
+from .players import Player, RandomPlayer
+
+__all__ = ["Board", "Player", "RandomPlayer"]
